@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hola, soy Daniel
 
-<!--
-**DanielGc2001/DanielGc2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy estudiante de Ingeniería de Software apasionado por el desarrollo de tecnología y la creación de soluciones informáticas.
 
-Here are some ideas to get you started:
+Me interesa aprender nuevas tecnologías, programación, bases de datos y desarrollo de aplicaciones. Siempre busco mejorar mis habilidades y adquirir conocimientos que me ayuden a crecer profesionalmente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Además de la tecnología, disfruto jugar baloncesto, ya que me permite desarrollar disciplina, trabajo en equipo y mantener un estilo de vida activo.
+
+ Mi objetivo es convertirme en un profesional capaz de desarrollar software innovador que aporte valor a las personas y a las organizaciones.
+
+## Tecnologías que estoy aprendiendo
+- C++
+- Java
+- SQL Server
+- HTML
+- CSS
+- Git y GitHub
+
+## Intereses
+- Desarrollo de Software
+- Inteligencia Artificial
+- Desarrollo Web
+- Bases de Datos
+- Tecnología e Innovación
+
+¡Gracias por visitar mi perfil! 😄
